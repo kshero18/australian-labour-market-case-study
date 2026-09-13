@@ -1,0 +1,8 @@
+# Data Source Register
+
+| Source | Dataset | What it measures | Population / Unit | Geography | Frequency | Period Used | Main Variables | Key Limitations | Used For |
+|---|---|---|---|---|---|---|---|---|---|
+| ABS | Labour Force | Employment and labour-force conditions | Working-age population / labour force | Australia & South Australia | Monthly | Jan 2021 – Jul 2026 | Employment, unemployment rate, participation rate, employment-to-population ratio | Headline indicators do not specifically represent graduates | Overall labour-market conditions and SA vs Australia |
+| QILT | 2025 Graduate Outcomes Survey | Employment outcomes after graduation | Undergraduate graduates | Australia | Annual | 2024–2025, with 2023 context | Full-time employment, overall employment, labour-force participation | Study areas are not occupations; outcomes do not directly measure job-search difficulty | Graduate outcomes by field |
+| JSA | NERO | Estimated employment by occupation and region | Employed persons by ANZSCO occupation | SA4 regions | Monthly | Aug 2021 – Aug 2026 | Estimated employment by occupation | Modelled estimates; not graduate-specific; should not be treated as precise counts or freely aggregated | Occupational and geographic differences |
+| ABS | Labour Account Modelled State/Territory Estimates by Industry | Jobs and vacancies by industry | Jobs / industries | States and territories | Quarterly | Mar 2021 – Jun 2026 | Main jobs, job vacancies | Industry is different from occupation; vacancies do not measure applicant competition | SA industry growth and current labour demand |
