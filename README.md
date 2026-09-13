@@ -4,6 +4,13 @@ This project explores whether finding professional work is genuinely becoming ha
 
 The analysis combines graduate employment outcomes, broader labour-market indicators, occupational employment trends and industry-level employment data to understand whether graduate employment difficulty reflects overall labour-market weakness or more specific differences across fields, occupations, industries and locations.
 
+## Tools
+
+- Python (pandas) — data cleaning and exploratory analysis
+- Power BI — dashboard development and DAX measures
+- Git & GitHub — version control and project documentation
+- GitHub Projects — Agile/Scrum task and sprint management
+
 ## Processed Data
 
 The dashboard uses the following processed datasets:
