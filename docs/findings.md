@@ -10,7 +10,7 @@ Is finding professional work genuinely getting harder for graduates, and what sh
 
 ### 1. Headline unemployment does not tell the full story
 
-South Australia currently has a lower unemployment rate than Australia overall. However, SA also has a lower labour force participation rate and employment-to-population ratio.
+In the July 2026 seasonally adjusted ABS snapshot used by the dashboard, South Australia had lower unemployment, labour force participation and employment-to-population rates than Australia overall. See the [dashboard measure checks](dashboard-measure-checks.md) for the three gaps in percentage points.
 
 This means that a lower unemployment rate by itself should not be interpreted as evidence that SA has a stronger labour market.
 

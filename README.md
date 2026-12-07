@@ -2,7 +2,9 @@
 
 This project explores whether finding professional work is genuinely becoming harder for graduates in Australia, with a particular focus on South Australia.
 
-The analysis combines graduate employment outcomes, broader labour-market indicators, occupational employment trends and industry-level employment data to understand whether graduate employment difficulty reflects overall labour-market weakness or more specific differences across fields, occupations, industries and locations.
+The analysis combines graduate employment outcomes, broader labour-market indicators, occupational employment trends and industry-level data. It gives a university careers team evidence to discuss study areas, occupations, industries and locations with graduates.
+
+**[Download the Power BI report](dashboard.pbix)** · [Check the figures against the source snapshots](docs/dashboard-measure-checks.md) · [Read the findings](docs/findings.md) · [View the data source register](docs/data_source_register.md)
 
 ## Tools
 
@@ -67,6 +69,8 @@ The case study followed a combined business analysis and data analysis approach:
 - Employment trends differed even between related occupations. Within the selected ICT occupations in Adelaide, some occupations recorded growth while others declined.
 - Most South Australian industries recorded employment growth between 2021 and 2026, but industry size, historical growth and current job vacancies showed different patterns.
 - Overall, the evidence suggests that graduate employment conditions are better understood through a combination of field, occupation, industry, location and broader labour-market indicators rather than a single headline measure.
+
+The dashboard measure checks record each source's period, the absolute and percentage-point changes, and the number of matched Adelaide regions behind each occupational estimate. Rebuild them from the committed CSVs with `python -m pip install pandas` followed by `python scripts/verify_dashboard.py`.
 
 ## Dashboard
 
